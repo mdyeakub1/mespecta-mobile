@@ -1,0 +1,10 @@
+{
+  "name": "Mespecta",
+  "short_name": "Mespecta",
+  "description": "Mobile leather production tracking for factory craftsmen.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#0f5bd8",
+  "icons": []
+}
